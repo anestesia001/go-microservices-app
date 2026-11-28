@@ -1,0 +1,4 @@
+.env
+docker-compose.yml
+order-service/Dockerfile
+product-service/Dockerfile
